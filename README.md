@@ -16,10 +16,6 @@
 | 12  | С3 (C4 Components, лекция 7)                | 10-c3-components.md    |
 | 13  | С4 (C4 Code, лекция 8)                      | 11-c4-code.md          |
 
-```mermaid
-"flowchart": {"nodeSpacing": 60, "rankSpacing": 80, "diagramPadding": 20, "wrappingWidth": 250}}
-```
 
-Спикеры сменяются от занятия к занятию; порядок выступления — по файлам 01→09.
 
 
